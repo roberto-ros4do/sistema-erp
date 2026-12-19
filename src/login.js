@@ -12,6 +12,7 @@ addEventListener('click', (event) => {
         if (!resposta.ok) {
             throw new Error('Erro ao realizar login');
         }
+        window.location.href = 'index.html';
     }catch(error){
         console.error("Erro ao capturar os valores de login e senha:", error);
     }
