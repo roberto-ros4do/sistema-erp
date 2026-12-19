@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Registro de Alteração</title>
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../css/bootstrap-icons.min.css">
 </head>
 <body>
     <header class="border-bottom border-primary-subtle bg-body">
@@ -40,7 +40,7 @@
                 <div class="border-bottom ps-3 pb-2">
                     <strong>Dados da alteração:</strong>
                 </div>
-                    <form class="row my-3 m-4">
+                    <form id="formulario" class="row my-3 m-4">
                         <div class="col-12 col-md-6 my-2" id="nome">
                             <label class="mb-1" for=""><strong>Nome do Produto:</strong></label>
                             <input type="text" class="form-control" id="nomeProd">
@@ -77,36 +77,6 @@
             </div>
         </div>
     </main>
-    <script>
-        function verificar(){
-            event.preventDefault() // não deixa o comportamento padrão começar(no caso de formulário recarregar a página)
-            var prod = document.getElementById("nomeProd").value
-            var divProd = document.getElementById("nome")
-
-
-            var id = document.getElementById('idProd').value
-            var divId = document.getElementById('id')
-            
-            var tipo = document.getElementById('sel').value
-            var divTipo = document.getElementById('tipo')
-
-            var valor = document.getElementById('valorEnvolvido').value
-            var divValor = document.getElementById('valor')
-
-            var unid = document.getElementById("unid").value
-            var divUnid = document.getElementById('unidades')
-
-            var campo = [prod, id, tipo, valor, unid]
-            var div = [divProd, divId, divTipo, divValor, divUnid]
-            for(var pos=0; pos<campo.length; pos++){
-                if (campo[pos]==''){
-                    var p = document.createElement('p') 
-                    p.textContent = "*Campo obrigatório"
-                    p.style.color = 'red'
-                    div[pos].appendChild(p)
-                }
-            }
-        }
-    </script>
+    <script src="../../src/atividade_cadastra.js"></script>
 </body>
 </html>

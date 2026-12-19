@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
 </head>
 <body>
     <header class="border-bottom border-primary-subtle bg-body">
@@ -40,9 +40,9 @@
                         <ul class="nav justify-content-end">
                         <!--nav deixa os itens de lista alinhados na horizontal automaticamente-->
                             <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-fill"></i> Inicio</a></li>
-                            <li class="nav-item"><a class="nav-link" href="produto_lista.html"><i class="bi bi-box-fill"></i> Produtos</a></li>
-                            <li class="nav-item"><a class="nav-link" href="atividade_lista.html"><i class="bi bi-arrow-repeat"></i> Movimentações</a></li>
-                            <li class="nav-item"><a  class="nav-link" href="extrato_lista.html"><i class="bi bi-receipt"></i> Histórico de Transações</a></li>
+                            <li class="nav-item"><a class="nav-link" href="produto/produto_lista.html"><i class="bi bi-box-fill"></i> Produtos</a></li>
+                            <li class="nav-item"><a class="nav-link" href="atividade/atividade_lista.html"><i class="bi bi-arrow-repeat"></i> Movimentações</a></li>
+                            <li class="nav-item"><a  class="nav-link" href="extrato/extrato_lista.html"><i class="bi bi-receipt"></i> Histórico de Transações</a></li>
                             <!--Classe nav-item depende da classe nav no ul-->
                             <!--Nav-item serve para organizar os itens da navegação-->
                             <!--Nav-link é pra deixar o link bonitinho-->
@@ -71,20 +71,20 @@
             <h3><i class="bi bi-journal-check fs-4"></i> Resumos</h3>
             <div class="row"> 
                 <div class="col-6">
-                    <h4><span class="badge text-bg-primary">0</span></h4>
+                    <h4><span id="produtosCadastrados" class="badge text-bg-primary">0</span></h4>
                     <!--Bage cria um retângulo com fundo colorido e bordas arredondadas-->
                     <p>Produtos Cadastrados</p>
                 </div>
                 <div class="col-6">
-                    <h4><span class="badge text-bg-primary">0</span></h4>
-                    Fornecedores
+                    <h4><span id="saldo" class="badge text-bg-primary">0</span></h4>
+                    Saldo
                 </div>
                 <div class="col-6">
-                    <h4><span class="badge text-bg-primary">0</span></h4>
+                    <h4><span id="estoqueBaixo" class="badge text-bg-primary">0</span></h4>
                     Estoque Baixo
                 </div>
                 <div class="col-6">
-                    <h4><span class="badge text-bg-primary">0</span></h4>
+                    <h4><span id="usuariosAtivos" class="badge text-bg-primary">0</span></h4>
                     Usuários ativos
                 </div>
                 <!--Nessa configuração, como as duas primeiras divs são .col-6 elas vão ocupar toda a linha(as duas juntas somam 12)
@@ -104,5 +104,6 @@
     <footer class="">
     </footer>
     <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="../src/index.js"></script>
 </body>
 </html>
