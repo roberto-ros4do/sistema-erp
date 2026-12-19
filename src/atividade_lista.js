@@ -1,4 +1,4 @@
-function carregarProdutos() {
+function carregarAtividade() {
     try {
         const nome = document.getElementById('nomeProd').value;
         const quemFez = document.getElementById('quemFez').value;
